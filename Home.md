@@ -73,6 +73,8 @@ This is important to avoid players spamming the mentions.
 
 ### Nearby - Radius
 This is to determine the targeted players within what radius of the sender.
+> [!CAUTION]
+> You should keep this low to avoid server laggings.
 
 ### Group - Disabled Groups
 This is to disable mentions of specified groups.
