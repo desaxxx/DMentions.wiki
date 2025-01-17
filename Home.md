@@ -88,7 +88,7 @@ This value must not changed manually. It is required to check if the file versio
 The some-language.yml
 
 Every key is important to keep same. You can create your own language file as long as you fill all the keys that are in default language file.
-Also if you want to share this file, you can open an issue and post there for me and the people speak that language. That would be much appreciated!
+Also if you want to **share this file**, you can open an issue and post there for me and the people speak that language. **That would be much appreciated!**
 > [!NOTE]
 > The keys that are in default language file is called when some keys are missing in your selected file.
 
