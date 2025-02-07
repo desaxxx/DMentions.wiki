@@ -53,7 +53,7 @@ This is the sound that will be played to the mention sender and the targeted pla
 ### Keyword
 This is the required keyword to call the relevant mention.
 > [!IMPORTANT]
-> The player mentions does not include keyword. They are called when the player name is entered in chat.
+> The player mentions does not include keyword. They are called when the player name is entered in chat separated from other words.
 
 > [!CAUTION]
 > This key is applied to all groups in **group mentioning**.
