@@ -45,7 +45,7 @@ The required permission for a player to use this mentioning.
 ### Sound
 This is the sound that will be played to the mention sender and the targeted players.
 > [!NOTE]
-> You can keep this absent to cancel sounds.
+> You can keep this value empty("") to cancel sounds.
 
 > [!CAUTION]
 > This key is applied to each group in **group mentioning**. So keep it within group.list section
