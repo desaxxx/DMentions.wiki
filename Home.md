@@ -48,7 +48,7 @@ This is the sound that will be played to the mention sender and the targeted pla
 > You can keep this value empty("") to cancel sounds.
 
 > [!CAUTION]
-> This key is applied to each group in **group mentioning**. So keep it within group.list section
+> This key is applied to each group separately in **group mentioning**. So keep it within group.list section
 
 ### Keyword
 This is the required keyword to call the relevant mention.
@@ -61,7 +61,7 @@ This is the required keyword to call the relevant mention.
 ### Display
 This is about how the mention will be displayed in chat.
 > [!CAUTION]
-> This key is applied to each group in **group mentioning**. So keep it within group.list section
+> This key is applied to each group separately in **group mentioning**. So keep it within group.list section
 
 ### Cooldown
 This is important to avoid players spamming the mentions.
@@ -69,7 +69,7 @@ This is important to avoid players spamming the mentions.
 > This value is an integer and needs to be entered in time unit of seconds.
 
 > [!CAUTION]
-> This key is applied to each group in **group mentioning**. So keep it within group.list section
+> This key is applied to each group separately in **group mentioning**. So keep it within group.list section
 
 ### Nearby - Radius
 This is to determine the targeted players within what radius of the sender.
