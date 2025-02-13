@@ -1,3 +1,4 @@
+[![](https://jitpack.io/v/desaxxx/DMentions.svg)](https://jitpack.io/#desaxxx/DMentions)
 ## Adding to Maven Project
 
 ```
@@ -8,6 +9,9 @@
   </repository>
 </repositories>
 ```
+> [!NOTE]
+> Latest version is at head of the page
+
 ```
 <dependency>
   <groupId>com.github.desaxxx</groupId>
