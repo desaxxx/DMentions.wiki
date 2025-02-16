@@ -19,3 +19,23 @@
   <version>LATEST.VERSION.HERE</version>
 </dependency>
 ```
+
+## Adding to Gradle Project
+
+```
+dependencyResolutionManagement {
+  repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+  repositories {
+    mavenCentral()
+    maven { url 'https://jitpack.io' }
+  }
+}
+```
+> [!NOTE]
+> Latest version is at head of the page
+
+```
+dependencies {
+  implementation 'com.github.desaxxx:DMentions:LATEST.VERSION.HERE'
+}
+```
