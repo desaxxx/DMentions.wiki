@@ -32,6 +32,8 @@ This is an important section in the config file to match the player's chat color
 
 ## Disabled Worlds
 Players won't be able to use any mention keyword in these worlds.
+> [!NOTE]
+> You can keep this value empty([]) to cancel disabling any world.
 
 ## Mentioning
 
