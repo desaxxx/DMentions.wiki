@@ -1,7 +1,7 @@
 # Welcome!
 DMentions is a Minecraft plugin that supports mentioning player in chat with many features.
 
-There are some files that you may want to edit if the default settings are not to your liking. I'll be explaining them clearly as possible. You can open an issue [here](https://github.com/desaxxx/DMentions/issues) if you get stuck somewhere anyway **after reading the wiki**.
+There are some files that you may want to edit if the default settings are not to your liking. I'll be explaining them clearly as possible. You can open an issue [here](https://github.com/desaxxx/DMentions/issues) if you still need help **after reading the wiki**.
 
 # The Configuration File
 The config.yml
@@ -11,7 +11,7 @@ This defines the file that contains in-game messages. You should enter a valid f
 If the value you entered is invalid, the plugin will take the default language for referance.
 > [!NOTE]
 > The default language file is en-US.yml.\
-> Console errors are not included in these files.
+> Console error messages are not included in these files.
 
 > [!CAUTION]
 > You may see an error if the default language file is absent. Please reload the plugin to regenerate it.
@@ -29,6 +29,9 @@ This is an important section in the config file to match the player's chat color
 
 > [!IMPORTANT]
 > The key \_\_OTHER\_\_ is also used when the server does not include plugin LuckPerms.
+
+## Disabled Worlds
+Players won't be able to use any mention keyword in these worlds.
 
 ## Mentioning
 
