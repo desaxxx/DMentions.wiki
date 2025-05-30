@@ -22,6 +22,24 @@ Whether the plugin should check the latest version from spigot and notify you.
 ## Mention Limit
 This is for limiting the mentions in a single chat message. After reaching the limit, the rest mentions in the message will be ignored.
 
+## Vanish Respect
+This option erases player's name from valid keywords when enabled, preventing mentioning the vanished players. It gets added back they exit from vanish state.
+
+> [!IMPORTANT]
+> This option requires EssentialsX to be installed.
+
+## AFK Respect
+This option prevents mentioning players that's marked as AFK when enabled.
+
+> [!IMPORTANT]
+> This option requires EssentialsX to be installed.
+
+## Ignore respect
+This option prevents players to mention a player who ignores the sender. (targeted player used /ignore <sender player>)
+
+> [!IMPORTANT]
+> This option requires EssentialsX to be installed.
+
 ## Suffix Colors
 This is an important section in the config file to match the player's chat color after mention word. You have to add all your groups in this section to avoid making messages look awkward.
 > [!NOTE]
