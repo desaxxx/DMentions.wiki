@@ -29,7 +29,8 @@ This option erases player's name from valid keywords when enabled, preventing me
 > This option requires EssentialsX or Staff++ to be installed.
 
 ## Vanish Provider
-This option specifies vanish provider for the server. Possible providers are auto, essentials and staff++.
+This option specifies vanish provider for the server. Possible providers are auto, essentials and staff++.\
+Staff++ has more priority than EssentialsX if used auto provider and the server has both of the plugins.
 
 > [!IMPORTANT]
 > This option requires EssentialsX or Staff++ to be installed.
