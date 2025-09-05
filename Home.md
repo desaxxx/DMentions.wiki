@@ -26,7 +26,13 @@ This is for limiting the mentions in a single chat message. After reaching the l
 This option erases player's name from valid keywords when enabled, preventing mentioning the vanished players. It gets added back they exit from vanish state.
 
 > [!IMPORTANT]
-> This option requires EssentialsX to be installed.
+> This option requires EssentialsX or Staff++ to be installed.
+
+## Vanish Provider
+This option specifies vanish provider for the server. Possible providers are auto, essentials and staff++.
+
+> [!IMPORTANT]
+> This option requires EssentialsX or Staff++ to be installed.
 
 ## AFK Respect
 This option prevents mentioning players that's marked as AFK when enabled.
@@ -94,10 +100,13 @@ This is important to avoid players spamming the mentions.
 > [!CAUTION]
 > This key is applied to each group separately in **group mentioning**. So keep it within group.list section
 
+### Player - Customized Display
+This mention display applies to player who manually changed their display with command `/dmentions customize <nick>`
+
 ### Nearby - Radius
 This is to determine the targeted players within what radius of the sender.
 > [!CAUTION]
-> You should keep this low to avoid server laggings.
+> You should keep this low to avoid server lags.
 
 ### Group - Disabled Groups
 This is to disable mentions of specified groups.
