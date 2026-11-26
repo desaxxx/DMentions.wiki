@@ -1,3 +1,6 @@
+> [!WARNING]
+> This page is for DMentions 1.8. DMentions 2.0 has no public API yet.
+
 [![](https://jitpack.io/v/desaxxx/DMentions.svg)](https://jitpack.io/#desaxxx/DMentions)
 ## Adding to Maven Project
 
